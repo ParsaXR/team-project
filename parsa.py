@@ -1,1 +1,1 @@
-# print parsa
+print("parsa")
