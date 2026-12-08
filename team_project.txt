@@ -2,3 +2,4 @@ team project
 version 1.0
 Feature A implemented
 Feature B implemented
+new line
